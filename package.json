@@ -1,0 +1,34 @@
+{
+  "name": "ai-advesirial-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx ts-node src/index.ts",
+    "demo": "npx ts-node src/demo-server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "axios": "^1.14.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "json-schema": "^0.4.0",
+    "json-schema-faker": "^0.6.0",
+    "mongoose": "^9.3.3",
+    "openai": "^6.33.0",
+    "playwright": "^1.59.1",
+    "typescript": "^6.0.2",
+    "winston": "^3.19.0",
+    "yaml": "^2.8.3"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/express": "^5.0.6",
+    "ts-node": "^10.9.2"
+  }
+}

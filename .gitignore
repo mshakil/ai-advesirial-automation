@@ -1,0 +1,47 @@
+# Dependency directories
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Build Outputs
+dist/
+build/
+out/
+/.npm/
+
+# Generated Test Reports & Logs
+reports/*.pdf
+reports/*.html
+*.log
+logs/
+
+# Testing and Coverage
+coverage/
+.nyc_output/
+
+# IDE and Editor Directories
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Typescript
+*.tsbuildinfo

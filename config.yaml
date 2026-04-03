@@ -1,0 +1,44 @@
+app_name: "FinTech Demo Platform"
+base_url: "http://localhost:3000"
+persona: "chaos"
+auth:
+  type: "token"
+  token_endpoint: "/api/v1/auth"
+modules:
+  login:
+    type: "ui"
+    entry_point: "/login"
+    risk: "high"
+  checkout_api:
+    type: "api"
+    entry_point: "/api/v1/checkout"
+    risk: "high"
+  user_profile:
+    type: "ui"
+    entry_point: "/profile"
+    risk: "high"
+  settings_ui:
+    type: "ui"
+    entry_point: "/settings"
+    risk: "high"
+  cart_ui:
+    type: "ui"
+    entry_point: "/cart"
+    risk: "high"
+  user_api:
+    type: "api"
+    entry_point: "/api/v1/user"
+    risk: "high"
+  settings_api:
+    type: "api"
+    entry_point: "/api/v1/settings"
+    risk: "high"
+  cart_add_api:
+    type: "api"
+    entry_point: "/api/v1/cart/add"
+    risk: "high"
+adversarial_settings:
+  network_lag: true
+  lag_duration_ms: 1000
+  dropped_packets: true
+  malformed_data: true
